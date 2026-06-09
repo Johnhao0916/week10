@@ -1,0 +1,1375 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cognitive Forge 認知鑄造所｜公司開幕公告</title>
+    <meta
+      name="description"
+      content="Cognitive Forge 認知鑄造所協助高速成長的 AI SaaS 團隊建立可信任的人機協作架構。"
+    />
+    <style>
+      :root {
+        --ink: #f3f7fb;
+        --muted: #a9b6c5;
+        --quiet: #7d8b9a;
+        --line: rgba(190, 207, 226, 0.18);
+        --line-strong: rgba(202, 219, 239, 0.32);
+        --panel: rgba(16, 23, 32, 0.82);
+        --panel-solid: #111923;
+        --graphite: #1d2630;
+        --graphite-2: #25313c;
+        --navy: #071322;
+        --navy-2: #0b1b2e;
+        --steel: #9eb3c7;
+        --signal: #72d2ff;
+        --signal-soft: rgba(114, 210, 255, 0.18);
+        --white: #ffffff;
+        --warn: #d9b46c;
+        --ok: #8bd9b1;
+        --danger: #ec7c82;
+        --shadow: 0 22px 80px rgba(0, 0, 0, 0.34);
+        --radius: 8px;
+        font-family:
+          Inter,
+          "Noto Sans TC",
+          "PingFang TC",
+          "Microsoft JhengHei",
+          system-ui,
+          sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at 8% 2%, rgba(114, 210, 255, 0.11), transparent 26rem),
+          linear-gradient(180deg, #06101d 0%, #0b1420 45%, #111820 100%);
+        color: var(--ink);
+        min-height: 100vh;
+        letter-spacing: 0;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+        background-size: 72px 72px;
+        mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.72), transparent 72%);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      textarea {
+        font: inherit;
+      }
+
+      .page {
+        overflow: hidden;
+      }
+
+      .shell {
+        width: min(1160px, calc(100% - 40px));
+        margin: 0 auto;
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        background: rgba(7, 19, 34, 0.82);
+        backdrop-filter: blur(18px);
+      }
+
+      .topbar-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 72px;
+        gap: 24px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-width: 0;
+      }
+
+      .brand-mark {
+        width: 36px;
+        height: 36px;
+        border: 1px solid var(--line-strong);
+        background:
+          linear-gradient(135deg, rgba(114, 210, 255, 0.22), rgba(255, 255, 255, 0.02)),
+          #101923;
+        display: grid;
+        place-items: center;
+        flex: 0 0 auto;
+      }
+
+      .brand-mark::before {
+        content: "";
+        width: 14px;
+        height: 14px;
+        border: 2px solid var(--signal);
+        border-left-color: transparent;
+        transform: rotate(45deg);
+      }
+
+      .brand-name {
+        display: grid;
+        gap: 1px;
+        line-height: 1.08;
+      }
+
+      .brand-name strong {
+        font-size: 0.98rem;
+        font-weight: 700;
+      }
+
+      .brand-name span {
+        color: var(--muted);
+        font-size: 0.78rem;
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .nav a {
+        transition: color 180ms ease;
+      }
+
+      .nav a:hover {
+        color: var(--ink);
+      }
+
+      .hero {
+        position: relative;
+        min-height: min(760px, calc(100svh - 160px));
+        display: grid;
+        align-items: center;
+        padding: 48px 0 58px;
+        isolation: isolate;
+        overflow: hidden;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background:
+          linear-gradient(90deg, rgba(6, 16, 29, 0.98) 0%, rgba(6, 16, 29, 0.84) 42%, rgba(6, 16, 29, 0.3) 100%),
+          linear-gradient(180deg, rgba(6, 16, 29, 0.28), rgba(6, 16, 29, 0.88));
+      }
+
+      .hero-grid {
+        display: block;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--steel);
+        font-size: 0.85rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        margin: 0 0 22px;
+      }
+
+      .eyebrow::before {
+        content: "";
+        width: 32px;
+        height: 1px;
+        background: var(--signal);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(3.2rem, 6.4vw, 5.4rem);
+        line-height: 0.93;
+        font-weight: 780;
+        max-width: 760px;
+      }
+
+      .hero-title-cn {
+        display: block;
+        margin-top: 12px;
+        color: var(--steel);
+        font-size: clamp(1.18rem, 2.2vw, 1.5rem);
+        line-height: 1.45;
+        font-weight: 600;
+      }
+
+      .tagline {
+        margin: 24px 0 0;
+        color: var(--ink);
+        font-size: clamp(1.35rem, 2.4vw, 2rem);
+        line-height: 1.45;
+        font-weight: 650;
+        max-width: 780px;
+      }
+
+      .tagline span {
+        display: block;
+        margin-top: 8px;
+        color: var(--muted);
+        font-size: 0.98rem;
+        font-weight: 500;
+      }
+
+      .hero-grid > div:first-child {
+        position: relative;
+        z-index: 4;
+        width: min(720px, 100%);
+      }
+
+      .hero-copy {
+        margin: 22px 0 0;
+        color: var(--muted);
+        font-size: 1.04rem;
+        line-height: 1.9;
+        max-width: 690px;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+        margin-top: 28px;
+      }
+
+      .button {
+        border: 1px solid var(--line-strong);
+        min-height: 48px;
+        padding: 0 20px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        color: var(--ink);
+        background: rgba(255, 255, 255, 0.035);
+        cursor: pointer;
+        transition:
+          transform 180ms ease,
+          background 180ms ease,
+          border-color 180ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-1px);
+        border-color: rgba(114, 210, 255, 0.55);
+        background: rgba(114, 210, 255, 0.08);
+      }
+
+      .button-primary {
+        border-color: rgba(114, 210, 255, 0.48);
+        background: linear-gradient(180deg, rgba(114, 210, 255, 0.24), rgba(114, 210, 255, 0.1));
+      }
+
+      .button svg {
+        width: 18px;
+        height: 18px;
+        flex: 0 0 auto;
+      }
+
+      .hero-meta {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1px;
+        margin-top: 30px;
+        border: 1px solid var(--line);
+        background: var(--line);
+        max-width: 650px;
+      }
+
+      .hero-meta div {
+        min-height: 92px;
+        padding: 18px;
+        background: rgba(11, 22, 34, 0.78);
+      }
+
+      .hero-meta strong {
+        display: block;
+        color: var(--white);
+        font-size: 1.35rem;
+        line-height: 1;
+      }
+
+      .hero-meta span {
+        display: block;
+        margin-top: 9px;
+        color: var(--quiet);
+        font-size: 0.82rem;
+        line-height: 1.45;
+      }
+
+      .visual-wrap {
+        position: absolute;
+        inset: 0;
+        z-index: -2;
+        min-height: 0;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        border-left: 0;
+        border-right: 0;
+        background:
+          linear-gradient(180deg, rgba(255, 255, 255, 0.025), transparent 24%),
+          rgba(9, 18, 29, 0.62);
+        box-shadow: none;
+        overflow: hidden;
+      }
+
+      .visual-wrap::before {
+        content: "";
+        position: absolute;
+        inset: 18px max(18px, calc((100vw - 1160px) / 2));
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        pointer-events: none;
+      }
+
+      .visual-header,
+      .visual-footer {
+        position: absolute;
+        z-index: 2;
+        left: max(28px, calc((100vw - 1160px) / 2 + 18px));
+        right: max(28px, calc((100vw - 1160px) / 2 + 18px));
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: var(--steel);
+        font-size: 0.78rem;
+      }
+
+      .visual-header {
+        top: 28px;
+      }
+
+      .visual-footer {
+        bottom: 28px;
+      }
+
+      .status-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .status-chip::before {
+        content: "";
+        width: 8px;
+        height: 8px;
+        background: var(--ok);
+        box-shadow: 0 0 14px rgba(139, 217, 177, 0.82);
+      }
+
+      #commandCanvas {
+        width: 100%;
+        height: 100%;
+        min-height: 100%;
+        display: block;
+      }
+
+      .decision-panel {
+        position: absolute;
+        z-index: 3;
+        right: max(34px, calc((100vw - 1160px) / 2 + 34px));
+        bottom: 72px;
+        width: min(320px, calc(100% - 76px));
+        border: 1px solid var(--line-strong);
+        background: rgba(12, 20, 30, 0.88);
+        backdrop-filter: blur(14px);
+        padding: 18px;
+      }
+
+      .decision-panel h2 {
+        margin: 0;
+        font-size: 0.88rem;
+        color: var(--steel);
+        text-transform: uppercase;
+      }
+
+      .risk-row {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: 14px;
+        margin-top: 16px;
+      }
+
+      .risk-row span {
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+
+      .meter {
+        height: 7px;
+        margin-top: 7px;
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      .meter i {
+        display: block;
+        height: 100%;
+        width: var(--value);
+        background: var(--tone);
+      }
+
+      .risk-value {
+        color: var(--ink);
+        font-weight: 700;
+        font-size: 0.86rem;
+      }
+
+      main {
+        background: linear-gradient(180deg, #111820 0%, #111820 100%);
+      }
+
+      .section {
+        padding: 92px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.07);
+      }
+
+      .section-head {
+        display: grid;
+        grid-template-columns: minmax(220px, 0.42fr) minmax(0, 0.58fr);
+        gap: 48px;
+        align-items: start;
+        margin-bottom: 42px;
+      }
+
+      .section-kicker {
+        color: var(--signal);
+        font-size: 0.8rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        margin: 0 0 15px;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: clamp(2rem, 4.4vw, 3.6rem);
+        line-height: 1.05;
+        font-weight: 760;
+      }
+
+      .section-head p,
+      .story-body p,
+      .target-list p,
+      .service-card p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.9;
+        font-size: 1rem;
+      }
+
+      .story-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(300px, 0.42fr);
+        gap: 38px;
+        align-items: stretch;
+      }
+
+      .story-body {
+        padding: 36px 0;
+      }
+
+      .quote-panel {
+        border-left: 1px solid var(--signal);
+        padding: 34px 34px 34px 28px;
+        background: rgba(255, 255, 255, 0.025);
+        display: grid;
+        align-content: center;
+      }
+
+      .quote-panel strong {
+        display: block;
+        color: var(--ink);
+        font-size: clamp(1.55rem, 3vw, 2.25rem);
+        line-height: 1.28;
+        font-weight: 720;
+      }
+
+      .quote-panel span {
+        display: block;
+        margin-top: 18px;
+        color: var(--quiet);
+        line-height: 1.7;
+      }
+
+      .target-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1px;
+        border: 1px solid var(--line);
+        background: var(--line);
+      }
+
+      .target-list {
+        min-height: 245px;
+        padding: 28px;
+        background: rgba(17, 25, 35, 0.78);
+      }
+
+      .target-list h3,
+      .service-card h3 {
+        margin: 18px 0 12px;
+        font-size: 1.18rem;
+        line-height: 1.3;
+      }
+
+      .target-icon,
+      .service-icon {
+        width: 44px;
+        height: 44px;
+        border: 1px solid var(--line-strong);
+        display: grid;
+        place-items: center;
+        color: var(--signal);
+        background: rgba(114, 210, 255, 0.055);
+      }
+
+      .target-icon svg,
+      .service-icon svg {
+        width: 22px;
+        height: 22px;
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+
+      .service-card {
+        position: relative;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        background:
+          linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01)),
+          rgba(17, 25, 35, 0.84);
+        padding: 28px;
+        min-height: 345px;
+      }
+
+      .service-card::after {
+        content: attr(data-index);
+        position: absolute;
+        right: 22px;
+        top: 18px;
+        color: rgba(255, 255, 255, 0.08);
+        font-size: 3.6rem;
+        font-weight: 800;
+        line-height: 1;
+      }
+
+      .deliverables {
+        display: grid;
+        gap: 10px;
+        margin-top: 24px;
+        padding-top: 22px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .deliverables span {
+        display: flex;
+        align-items: start;
+        gap: 10px;
+        color: var(--steel);
+        font-size: 0.9rem;
+        line-height: 1.55;
+      }
+
+      .deliverables span::before {
+        content: "";
+        width: 7px;
+        height: 7px;
+        margin-top: 7px;
+        background: var(--signal);
+        flex: 0 0 auto;
+      }
+
+      .intake {
+        display: grid;
+        grid-template-columns: minmax(0, 0.88fr) minmax(380px, 1.12fr);
+        gap: 48px;
+        align-items: start;
+      }
+
+      .intake-note {
+        position: sticky;
+        top: 106px;
+      }
+
+      .intake-note p {
+        margin: 22px 0 0;
+        color: var(--muted);
+        line-height: 1.9;
+      }
+
+      .criteria {
+        display: grid;
+        gap: 12px;
+        margin-top: 32px;
+      }
+
+      .criteria div {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 12px;
+        align-items: start;
+        color: var(--steel);
+        line-height: 1.6;
+      }
+
+      .criteria svg {
+        width: 18px;
+        height: 18px;
+        margin-top: 3px;
+        color: var(--signal);
+      }
+
+      .form-panel {
+        border: 1px solid var(--line);
+        background: rgba(16, 24, 34, 0.86);
+        box-shadow: var(--shadow);
+        padding: 30px;
+      }
+
+      form {
+        display: grid;
+        gap: 18px;
+      }
+
+      label {
+        display: grid;
+        gap: 9px;
+        color: var(--steel);
+        font-size: 0.86rem;
+        font-weight: 650;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        background: rgba(4, 9, 15, 0.45);
+        color: var(--ink);
+        padding: 15px 16px;
+        min-height: 50px;
+        outline: none;
+        border-radius: 0;
+        transition:
+          border-color 160ms ease,
+          background 160ms ease,
+          box-shadow 160ms ease;
+      }
+
+      textarea {
+        min-height: 132px;
+        resize: vertical;
+      }
+
+      input:focus,
+      textarea:focus {
+        border-color: rgba(114, 210, 255, 0.65);
+        background: rgba(7, 15, 24, 0.82);
+        box-shadow: 0 0 0 3px rgba(114, 210, 255, 0.1);
+      }
+
+      ::placeholder {
+        color: rgba(169, 182, 197, 0.52);
+      }
+
+      .form-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-top: 4px;
+      }
+
+      .form-footer p {
+        margin: 0;
+        color: var(--quiet);
+        font-size: 0.82rem;
+        line-height: 1.55;
+      }
+
+      .submit-button {
+        flex: 0 0 auto;
+      }
+
+      .success {
+        display: none;
+        min-height: 430px;
+        align-content: center;
+        gap: 22px;
+      }
+
+      .success.is-visible {
+        display: grid;
+      }
+
+      .success-mark {
+        width: 58px;
+        height: 58px;
+        border: 1px solid rgba(139, 217, 177, 0.55);
+        display: grid;
+        place-items: center;
+        color: var(--ok);
+        background: rgba(139, 217, 177, 0.08);
+      }
+
+      .success-mark svg {
+        width: 30px;
+        height: 30px;
+      }
+
+      .success h3 {
+        margin: 0;
+        font-size: clamp(1.6rem, 4vw, 2.65rem);
+        line-height: 1.18;
+      }
+
+      .success p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 1.05rem;
+        line-height: 1.9;
+      }
+
+      footer {
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 34px 0;
+        color: var(--quiet);
+      }
+
+      .footer-inner {
+        display: flex;
+        justify-content: space-between;
+        gap: 18px;
+        align-items: center;
+        font-size: 0.85rem;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      @media (max-width: 980px) {
+        .hero-grid,
+        .section-head,
+        .story-grid,
+        .intake {
+          grid-template-columns: 1fr;
+        }
+
+        .visual-wrap {
+          min-height: 0;
+        }
+
+        #commandCanvas {
+          min-height: 100%;
+        }
+
+        .services-grid,
+        .target-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .target-list,
+        .service-card {
+          min-height: auto;
+        }
+
+        .intake-note {
+          position: static;
+        }
+      }
+
+      @media (max-width: 720px) {
+        .shell {
+          width: min(100% - 28px, 1160px);
+        }
+
+        .topbar-inner {
+          min-height: 64px;
+        }
+
+        .nav {
+          display: none;
+        }
+
+        .brand-name span {
+          display: none;
+        }
+
+        .hero {
+          min-height: calc(100svh - 110px);
+          padding: 36px 0 42px;
+        }
+
+        h1 {
+          font-size: clamp(3rem, 17vw, 4.4rem);
+        }
+
+        .hero-copy {
+          font-size: 0.96rem;
+        }
+
+        .hero-meta {
+          display: none;
+        }
+
+        .visual-wrap {
+          min-height: 0;
+        }
+
+        .visual-header,
+        .visual-footer {
+          left: 20px;
+          right: 20px;
+          font-size: 0.68rem;
+        }
+
+        #commandCanvas {
+          min-height: 100%;
+        }
+
+        .decision-panel {
+          left: 22px;
+          right: 22px;
+          bottom: 56px;
+          width: auto;
+          padding: 14px;
+        }
+
+        .decision-panel .risk-row:nth-of-type(5),
+        .decision-panel .meter:nth-of-type(6) {
+          display: none;
+        }
+
+        .section {
+          padding: 66px 0;
+        }
+
+        .quote-panel,
+        .target-list,
+        .service-card,
+        .form-panel {
+          padding: 22px;
+        }
+
+        .form-footer {
+          align-items: stretch;
+          flex-direction: column;
+        }
+
+        .submit-button {
+          width: 100%;
+        }
+
+        .footer-inner {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar" aria-label="主導覽">
+        <div class="shell topbar-inner">
+          <a class="brand" href="#top" aria-label="Cognitive Forge 首頁">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name">
+              <strong>Cognitive Forge</strong>
+              <span>認知鑄造所</span>
+            </span>
+          </a>
+          <nav class="nav" aria-label="頁面段落">
+            <a href="#story">創辦人故事</a>
+            <a href="#clients">目標客戶</a>
+            <a href="#services">服務內容</a>
+            <a href="#contact">報名諮詢</a>
+          </nav>
+        </div>
+      </header>
+
+      <section id="top" class="hero">
+        <div class="shell hero-grid">
+          <div>
+            <p class="eyebrow">Opening Announcement</p>
+            <h1>
+              Cognitive Forge
+              <span class="hero-title-cn">認知鑄造所</span>
+            </h1>
+            <p class="tagline">
+              讓 AI 保持速度，讓人類保有判斷。
+              <span>Keep AI Fast. Keep Humans in Control.</span>
+            </p>
+            <p class="hero-copy">
+              我們為高速成長的 AI SaaS 團隊建立可控的人機協作架構：讓 AI 的產出速度不再稀釋使用者的決策品質、信任與責任邊界。
+            </p>
+            <div class="actions">
+              <a class="button button-primary" href="#contact">
+                預約系統評估
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a class="button" href="#services">
+                查看服務架構
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 5v14M19 12l-7 7-7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+            <div class="hero-meta" aria-label="核心定位">
+              <div>
+                <strong>20-50</strong>
+                <span>人高速成長期團隊</span>
+              </div>
+              <div>
+                <strong>3</strong>
+                <span>層認知治理架構</span>
+              </div>
+              <div>
+                <strong>48h</strong>
+                <span>審慎回覆諮詢請求</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="visual-wrap" aria-label="俯瞰決策節點與運作線條的指揮台主視覺">
+            <div class="visual-header">
+              <span>COGNITIVE CONTROL PLANE</span>
+              <span class="status-chip">HUMAN REVIEW ACTIVE</span>
+            </div>
+            <canvas id="commandCanvas"></canvas>
+            <div class="decision-panel" aria-hidden="true">
+              <h2>Decision Gate</h2>
+              <div class="risk-row">
+                <span>Ambiguity</span>
+                <span class="risk-value">72%</span>
+              </div>
+              <div class="meter" style="--tone: var(--warn); --value: 72%"><i></i></div>
+              <div class="risk-row">
+                <span>User Trust</span>
+                <span class="risk-value">86%</span>
+              </div>
+              <div class="meter" style="--tone: var(--ok); --value: 86%"><i></i></div>
+              <div class="risk-row">
+                <span>Auto Execute</span>
+                <span class="risk-value">Blocked</span>
+              </div>
+              <div class="meter" style="--tone: var(--danger); --value: 42%"><i></i></div>
+            </div>
+            <div class="visual-footer">
+              <span>REFLECT · CONFIRM · OVERRIDE</span>
+              <span>NODE 07 / RISK MAP</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <main>
+        <section id="story" class="section">
+          <div class="shell">
+            <div class="section-head">
+              <div>
+                <p class="section-kicker">Founder Story</p>
+                <h2>在 AI 加速時代，控制力才是真正的稀缺資源。</h2>
+              </div>
+              <p>
+                Cognitive Forge 由深耕 HCI 與資訊工程背景的認知系統架構師創立。我們觀察到「AI is the new UI」後，企業最大的風險已不只是開發速度，而是使用者在高速自動化中逐步失去判斷、信任與介入能力。
+              </p>
+            </div>
+            <div class="story-grid">
+              <div class="story-body">
+                <p>
+                  我們站在企業與 AI 之間，將使用者行為洞察轉譯為可執行的系統架構：什麼時候 AI 應該反問、什麼時候必須確認、什麼時候需要阻擋與人工覆核。Cognitive Forge 不只是協助團隊開發產品，而是替 AI 產品建立可被檢查、可被信任、也可被介入的認知協作機制。
+                </p>
+              </div>
+              <aside class="quote-panel">
+                <strong>速度不是失控的理由。好的 AI 產品，必須讓人類在關鍵時刻仍然坐在指揮位上。</strong>
+                <span>定位：企業與 AI 之間的認知架構師。</span>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section id="clients" class="section">
+          <div class="shell">
+            <div class="section-head">
+              <div>
+                <p class="section-kicker">Target Clients</p>
+                <h2>我們協助被 AI 反噬的新創團隊重新建立秩序。</h2>
+              </div>
+              <p>
+                服務對象是已全面擁抱 AI 開發、處於高速成長期，卻開始感到產品互動與決策品質正在失控的 AI SaaS 新創公司產品長與產品經理。
+              </p>
+            </div>
+            <div class="target-grid">
+              <article class="target-list">
+                <div class="target-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 7h16M7 7v13M17 7v13M9 4h6l1 3H8l1-3Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <h3>功能越做越快，產品越來越亂</h3>
+                <p>AI 讓迭代速度上升，但功能堆疊超過使用者理解與決策負荷。</p>
+              </article>
+              <article class="target-list">
+                <div class="target-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3v18M3 12h18M6.5 6.5l11 11M17.5 6.5l-11 11" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <h3>AI 互動失控，責任邊界模糊</h3>
+                <p>自動建議、自動代理與自動決策缺少明確介入點，團隊無法說清楚何時該停下。</p>
+              </article>
+              <article class="target-list">
+                <div class="target-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M6 5h12v6H6V5ZM8 16h8M10 20h4M12 11v9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <h3>使用者信任下降，決策更困惑</h3>
+                <p>介面看似更聰明，卻沒有把風險、替代方案與確認成本清楚呈現。</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="services" class="section">
+          <div class="shell">
+            <div class="section-head">
+              <div>
+                <p class="section-kicker">Services</p>
+                <h2>三層服務，把認知控制力嵌回產品。</h2>
+              </div>
+              <p>
+                從策略規範、介面元件到中介控制平台，我們讓「反問、確認、比較、攔截、覆核」成為 AI SaaS 產品的基礎能力。
+              </p>
+            </div>
+            <div class="services-grid">
+              <article class="service-card" data-index="01">
+                <div class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M5 5h14v14H5V5ZM8 9h8M8 13h5M16 17l2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <h3>AI 認知策略與互動規範設計</h3>
+                <p>建立 Cognitive Governance Framework，明確定義 AI Interaction Principles、決策風險地圖與「反問與確認」守則。</p>
+                <div class="deliverables">
+                  <span>AI Interaction Principles</span>
+                  <span>Decision Risk Map</span>
+                  <span>反問、確認與人工覆核規範</span>
+                </div>
+              </article>
+              <article class="service-card" data-index="02">
+                <div class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 6h16v12H4V6ZM8 10h3M8 14h8M15 10h1M18 10h1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <h3>認知摩擦介面設計</h3>
+                <p>把必要的停頓設計成防護功能，導入決策確認卡片、方案比較面板與風險提醒模組。</p>
+                <div class="deliverables">
+                  <span>決策確認卡片</span>
+                  <span>方案比較面板</span>
+                  <span>風險提醒元件庫</span>
+                </div>
+              </article>
+              <article class="service-card" data-index="03">
+                <div class="service-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 7h16M4 12h16M4 17h16M8 7v10M16 7v10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <h3>AI 監控與介入系統開發</h3>
+                <p>建置 AI Middleware 與中介控制平台，提供決策紀錄、高風險攔截、人工覆核與可追溯的 Control Plane。</p>
+                <div class="deliverables">
+                  <span>AI Middleware</span>
+                  <span>高風險攔截機制</span>
+                  <span>決策紀錄與覆核平台</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="section">
+          <div class="shell intake">
+            <div class="intake-note">
+              <p class="section-kicker">Client Intake</p>
+              <h2>提交目前最難控制的 AI 決策痛點。</h2>
+              <p>
+                我們會先判斷你的問題是否屬於認知治理、互動摩擦或底層控制機制的範疇，再回覆最合適的合作切入點。
+              </p>
+              <div class="criteria" aria-label="評估準則">
+                <div>
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>適合已推出 AI 功能、正在承受使用者決策困惑的團隊。</span>
+                </div>
+                <div>
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>適合需要把「人類介入點」產品化、系統化的 CPO 與 PM。</span>
+                </div>
+                <div>
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>適合願意用嚴格架構換取長期信任的 AI SaaS 公司。</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-panel">
+              <form id="intakeForm">
+                <label>
+                  公司名稱
+                  <input name="company" autocomplete="organization" placeholder="例如：Northstar AI" required />
+                </label>
+                <label>
+                  您的職稱
+                  <input name="title" autocomplete="job-title" placeholder="例如：CPO / Product Manager" required />
+                </label>
+                <label>
+                  目前 AI 開發最大的「失控痛點」
+                  <textarea name="pain" placeholder="請簡述目前最需要被控制、確認或人工覆核的 AI 決策場景。" required></textarea>
+                </label>
+                <label>
+                  聯絡 Email
+                  <input name="email" type="email" autocomplete="email" placeholder="name@company.com" required />
+                </label>
+                <div class="form-footer">
+                  <p>送出後會顯示確認訊息；此示範頁不會對外傳送資料。</p>
+                  <button class="button button-primary submit-button" type="submit">
+                    送出評估請求
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </button>
+                </div>
+              </form>
+              <div class="success" id="successPanel" aria-live="polite">
+                <div class="success-mark" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <h3>感謝您的信任</h3>
+                <p>
+                  Cognitive Forge 已收到您的請求，我們將審慎評估您的系統決策機制，並於 48 小時內與您聯繫。
+                </p>
+                <a class="button" href="#top">
+                  回到頁首
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="shell footer-inner">
+          <span>Cognitive Forge 認知鑄造所</span>
+          <span>Keep AI Fast. Keep Humans in Control.</span>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      const canvas = document.getElementById("commandCanvas");
+      const ctx = canvas.getContext("2d");
+      const nodes = [
+        { x: 0.18, y: 0.28, r: 8, tone: "#72d2ff", label: "Input" },
+        { x: 0.36, y: 0.2, r: 6, tone: "#9eb3c7", label: "Prompt" },
+        { x: 0.58, y: 0.26, r: 9, tone: "#d9b46c", label: "Risk" },
+        { x: 0.76, y: 0.18, r: 6, tone: "#9eb3c7", label: "Agent" },
+        { x: 0.25, y: 0.52, r: 7, tone: "#9eb3c7", label: "User" },
+        { x: 0.48, y: 0.5, r: 12, tone: "#72d2ff", label: "Control" },
+        { x: 0.72, y: 0.48, r: 8, tone: "#ec7c82", label: "Gate" },
+        { x: 0.37, y: 0.72, r: 6, tone: "#8bd9b1", label: "Review" },
+        { x: 0.63, y: 0.76, r: 7, tone: "#9eb3c7", label: "Record" },
+      ];
+      const links = [
+        [0, 1],
+        [1, 2],
+        [2, 3],
+        [0, 4],
+        [4, 5],
+        [5, 2],
+        [5, 6],
+        [6, 3],
+        [5, 7],
+        [7, 8],
+        [8, 6],
+      ];
+
+      function resizeCanvas() {
+        const rect = canvas.getBoundingClientRect();
+        const dpr = window.devicePixelRatio || 1;
+        canvas.width = Math.round(rect.width * dpr);
+        canvas.height = Math.round(rect.height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function drawGrid(width, height) {
+        ctx.clearRect(0, 0, width, height);
+        ctx.fillStyle = "#081422";
+        ctx.fillRect(0, 0, width, height);
+
+        const gradient = ctx.createRadialGradient(width * 0.5, height * 0.45, 0, width * 0.5, height * 0.45, width * 0.62);
+        gradient.addColorStop(0, "rgba(114, 210, 255, 0.12)");
+        gradient.addColorStop(0.5, "rgba(114, 210, 255, 0.03)");
+        gradient.addColorStop(1, "rgba(114, 210, 255, 0)");
+        ctx.fillStyle = gradient;
+        ctx.fillRect(0, 0, width, height);
+
+        ctx.strokeStyle = "rgba(255,255,255,0.055)";
+        ctx.lineWidth = 1;
+        const step = Math.max(42, width / 12);
+        for (let x = -step; x < width + step; x += step) {
+          ctx.beginPath();
+          ctx.moveTo(x, height * 0.08);
+          ctx.lineTo(x - width * 0.18, height * 0.94);
+          ctx.stroke();
+        }
+        for (let y = height * 0.12; y < height * 0.92; y += step * 0.8) {
+          ctx.beginPath();
+          ctx.moveTo(width * 0.08, y);
+          ctx.lineTo(width * 0.92, y + height * 0.04);
+          ctx.stroke();
+        }
+      }
+
+      function point(node, width, height) {
+        return {
+          x: node.x * width,
+          y: node.y * height,
+        };
+      }
+
+      function draw(time = 0) {
+        const width = canvas.clientWidth;
+        const height = canvas.clientHeight;
+        drawGrid(width, height);
+
+        links.forEach(([from, to], index) => {
+          const a = point(nodes[from], width, height);
+          const b = point(nodes[to], width, height);
+          const pulse = (Math.sin(time * 0.002 + index * 0.8) + 1) / 2;
+          ctx.strokeStyle = `rgba(114,210,255,${0.17 + pulse * 0.25})`;
+          ctx.lineWidth = 1.3;
+          ctx.beginPath();
+          ctx.moveTo(a.x, a.y);
+          ctx.lineTo(b.x, b.y);
+          ctx.stroke();
+
+          const t = (time * 0.00012 + index * 0.13) % 1;
+          const px = a.x + (b.x - a.x) * t;
+          const py = a.y + (b.y - a.y) * t;
+          ctx.fillStyle = "rgba(114,210,255,0.82)";
+          ctx.fillRect(px - 2, py - 2, 4, 4);
+        });
+
+        nodes.forEach((node, index) => {
+          const p = point(node, width, height);
+          const lift = Math.sin(time * 0.0015 + index) * 2;
+          ctx.fillStyle = "rgba(3,9,15,0.72)";
+          ctx.strokeStyle = "rgba(255,255,255,0.12)";
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.rect(p.x - 34, p.y + lift - 20, 68, 40);
+          ctx.fill();
+          ctx.stroke();
+
+          ctx.fillStyle = node.tone;
+          ctx.shadowColor = node.tone;
+          ctx.shadowBlur = 18;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y + lift, node.r, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.shadowBlur = 0;
+
+          ctx.fillStyle = "rgba(243,247,251,0.86)";
+          ctx.font = "11px Inter, system-ui, sans-serif";
+          ctx.textAlign = "center";
+          ctx.fillText(node.label, p.x, p.y + lift + 30);
+        });
+
+        const center = point(nodes[5], width, height);
+        ctx.strokeStyle = "rgba(114,210,255,0.28)";
+        ctx.lineWidth = 1;
+        for (let i = 0; i < 3; i += 1) {
+          const size = 92 + i * 40 + Math.sin(time * 0.001 + i) * 4;
+          ctx.strokeRect(center.x - size / 2, center.y - size / 2, size, size);
+        }
+
+        requestAnimationFrame(draw);
+      }
+
+      resizeCanvas();
+      requestAnimationFrame(draw);
+      window.addEventListener("resize", resizeCanvas);
+
+      const form = document.getElementById("intakeForm");
+      const successPanel = document.getElementById("successPanel");
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+        form.style.display = "none";
+        successPanel.classList.add("is-visible");
+        successPanel.focus?.();
+      });
+    </script>
+  </body>
+</html>

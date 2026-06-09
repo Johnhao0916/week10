@@ -1,0 +1,24 @@
+{
+  "bundleName": "gemini-cli-handoff",
+  "project": "Cognitive Forge landing page backend handoff",
+  "frontendEntry": "frontend/index.html",
+  "primaryInstructions": "README.md",
+  "allowedWork": [
+    "Add local backend",
+    "Add API endpoint for form submission",
+    "Wire existing form submit script to API with fetch",
+    "Store submissions in local JSON file or SQLite"
+  ],
+  "forbiddenWork": [
+    "Do not change markup",
+    "Do not change styles",
+    "Do not change layout",
+    "Do not change class names",
+    "Do not change the approved frontend visual design",
+    "Do not use external databases or remote form services"
+  ],
+  "api": {
+    "submitEndpoint": "POST /api/intake",
+    "storage": "local JSON file or SQLite only"
+  }
+}
